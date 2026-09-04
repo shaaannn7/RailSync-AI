@@ -1,0 +1,101 @@
+Wire_Section_ID,Wire_Section_Name,Voltage_Level,Location,Station,KM_Marker,Defect_Type,Severity,Severity_Label,Reported_By,Reported_Date,Estimated_Repair_Time,Power_Block_Required,Repair_Status,Remarks
+OHE-CR-0001,Section-ECR-046,25 kV AC,UP Line | MMCT-KALYAN | KM 376.2,SOLAPUR,50.88,Over-Speed Governor Fault,2,Low,Vivaan Kapadia,2026-04-07 01:14,4.6 hrs,No,Closed,Waiting EB approval
+OHE-ER-0002,Section-ER-043,1500 V DC,DN Line | AURANGABAD-LONAVALA | KM 156.7,KOLHAPUR,196.27,Insulator Flashover,2,Low,Ekalinga Narayanan,2026-08-03 16:21,4.0 hrs,No,Under Repair,
+OHE-ER-0003,Section-ER-059,750 V DC,DN Line | SOLAPUR-NGP | KM 336.1,LTT,119.29,Insulator Flashover,3,Medium,Ethan Bobal,2026-05-24 09:16,7.1 hrs,Yes,Under Repair,Mast replacement needed
+OHE-NCR-0004,Section-WR-009,750 V DC,UP Line | BHUSAVAL-IGATPURI | KM 92.9,NANDED,83.43,Feeder Cable Fault,2,Low,Ira Divan,2026-04-08 19:15,3.4 hrs,No,Pending EB,Mast replacement needed
+OHE-SCR-0005,Section-WR-001,1500 V DC,DN Line | DDR-MMCT | KM 407.6,IGATPURI,342.35,Section Insulator Damage,1,Very Low,Bakhshi Mishra,2026-08-18 02:59,2.4 hrs,No,Pending EB,Waiting EB approval
+OHE-CR-0006,Section-ER-051,25 kV AC,DN Line | THANE-PUNE | KM 137.4,BSL,390.37,Return Current Fault,1,Very Low,Barkha Chahal,2026-08-02 15:15,2.5 hrs,No,Open,Mast replacement needed
+OHE-ECR-0007,Section-SCR-053,1500 V DC,DN Line | NANDED-KURLA | KM 378.4,NANDED,109.27,Section Insulator Damage,1,Very Low,Lajita Devan,2026-08-11 00:11,1.2 hrs,Yes,Under Repair,TPC alerted
+OHE-CR-0008,Section-NR-029,1500 V DC,DN Line | VIRAR-GHATKOPAR | KM 408.4,GHATKOPAR,496.98,Sub-Station Trip,4,High,Faris Wali,2026-07-15 10:15,21.7 hrs,Yes,Closed,
+OHE-NER-0009,Section-NER-011,750 V DC,UP Line | DDR-DADAR | KM 103.3,DADAR,29.68,Booster Transformer Failure,3,Medium,Jeet Modi,2026-03-20 16:02,9.2 hrs,Yes,Under Repair,TPC alerted
+OHE-ER-0010,Section-CR-019,750 V DC,UP Line | KALYAN-GHATKOPAR | KM 257.2,DDR,481.39,Sub-Station Trip,5,Critical,Warinder Krishna,2026-08-20 04:24,43.8 hrs,Yes,Closed,
+OHE-NR-0011,Section-SR-016,25 kV AC,DN Line | KHOPOLI-VASAI | KM 414.2,MANMAD,71.09,Earthing Failure,1,Very Low,Sanaya Salvi,2026-03-13 06:58,1.5 hrs,No,Pending EB,Temporary repair done
+OHE-WR-0012,Section-NCR-026,750 V DC,DN Line | PANVEL-KALYAN | KM 347.4,NASIK ROAD,475.13,Booster Transformer Failure,1,Very Low,Janani Nagi,2026-04-17 19:37,2.2 hrs,Yes,Open,
+OHE-SCR-0013,Section-SR-055,25 kV AC,DN Line | DADAR-NANDED | KM 198.9,KURLA,105.93,Feeder Cable Fault,5,Critical,Charita Basak,2026-03-03 21:44,39.5 hrs,No,Closed,Mast replacement needed
+OHE-NCR-0014,Section-SR-055,1500 V DC,UP Line | DADAR-VASAI | KM 447.1,PUNE,49.79,Sub-Station Trip,3,Medium,Bachittar Gupta,2026-08-12 08:10,11.0 hrs,Yes,Open,Waiting EB approval
+OHE-CR-0015,Section-CR-028,25 kV AC,DN Line | KHOPOLI-DOMBIVLI | KM 66.0,BSL,437.21,Contact Wire Wear Excess,2,Low,Tripti Saran,2026-04-13 18:25,3.8 hrs,Yes,Closed,TPC alerted
+OHE-NR-0016,Section-SR-004,1500 V DC,UP Line | LONAVALA-THANE | KM 363.0,IGATPURI,327.74,OHE Height Deviation,1,Very Low,Balhaar Bhandari,2026-03-14 01:11,1.2 hrs,Yes,Pending EB,Power block requested
+OHE-SR-0017,Section-SR-034,750 V DC,DN Line | NASIK ROAD-CSTM | KM 4.0,KURLA,60.3,Over-Speed Governor Fault,1,Very Low,Advaith Contractor,2026-04-27 02:48,1.8 hrs,Yes,Pending EB,Power block requested
+OHE-WR-0018,Section-WR-047,25 kV AC,DN Line | LTT-VASAI | KM 183.8,DDR,191.36,Over-Speed Governor Fault,2,Low,Caleb Verma,2026-03-18 22:57,5.3 hrs,Yes,Under Repair,Power block requested
+OHE-CR-0019,Section-SCR-040,750 V DC,UP Line | BSL-NASIK ROAD | KM 175.6,LONAVALA,374.13,Contact Wire Wear Excess,3,Medium,Balendra Khanna,2026-06-11 13:50,8.5 hrs,Yes,Pending EB,Waiting EB approval
+OHE-WR-0020,Section-WR-009,25 kV AC,DN Line | SOLAPUR-PANVEL | KM 192.0,VASAI,395.54,Mast Damage,1,Very Low,Wridesh Sinha,2026-07-24 05:26,1.6 hrs,Yes,Under Repair,Mast replacement needed
+OHE-NCR-0021,Section-CR-019,750 V DC,DN Line | CSTM-GHATKOPAR | KM 423.5,MMCT,258.87,Dropper Wire Break,3,Medium,Sanya Sachdev,2026-08-13 16:12,7.1 hrs,No,Closed,
+OHE-SR-0022,Section-ER-032,1500 V DC,UP Line | LTT-PNVL | KM 249.8,AURANGABAD,444.36,Pantograph Entanglement,1,Very Low,Diya Baral,2026-05-12 19:52,3.0 hrs,No,Under Repair,Temporary repair done
+OHE-NCR-0023,Section-ER-027,1500 V DC,DN Line | NANDED-KHANDALA | KM 86.4,BELAPUR,36.5,Return Current Fault,4,High,Janani Oak,2026-08-08 21:12,12.8 hrs,No,Under Repair,Power block requested
+OHE-NER-0024,Section-NR-033,1500 V DC,DN Line | LONAVALA-KHOPOLI | KM 250.5,IGATPURI,350.91,Insulator Flashover,5,Critical,Kavya Prakash,2026-06-25 22:27,54.7 hrs,Yes,Under Repair,TPC alerted
+OHE-WR-0025,Section-NR-033,25 kV AC,DN Line | DADAR-DDR | KM 268.2,SOLAPUR,317.15,Over-Speed Governor Fault,1,Very Low,Neel Shanker,2026-07-14 21:01,2.3 hrs,Yes,Open,TPC alerted
+OHE-SR-0026,Section-SR-004,25 kV AC,DN Line | NGP-DOMBIVLI | KM 217.2,KOLHAPUR,304.42,Feeder Cable Fault,3,Medium,Yashasvi Pingle,2026-05-04 20:18,10.0 hrs,Yes,Under Repair,Power block requested
+OHE-NR-0027,Section-SER-045,25 kV AC,DN Line | BSL-MANMAD | KM 476.5,BSL,185.93,OHE Height Deviation,1,Very Low,Fariq Chadha,2026-04-22 19:08,2.6 hrs,No,Open,Power block requested
+OHE-NER-0028,Section-NCR-018,750 V DC,UP Line | NGP-KALYAN | KM 356.2,MANMAD,227.6,Booster Transformer Failure,2,Low,Nitara Rajan,2026-05-01 14:25,3.2 hrs,Yes,Under Repair,TPC alerted
+OHE-WR-0029,Section-SR-058,750 V DC,UP Line | KHANDALA-PANVEL | KM 57.7,PUNE,429.34,Pantograph Entanglement,1,Very Low,Harini Dar,2026-06-06 14:05,1.5 hrs,No,Closed,Temporary repair done
+OHE-NR-0030,Section-SR-055,25 kV AC,DN Line | NANDED-DADAR | KM 457.0,PNVL,160.9,Section Insulator Damage,5,Critical,Dalaja Som,2026-06-14 15:22,68.0 hrs,No,Closed,Power block requested
+OHE-WR-0031,Section-NR-033,750 V DC,UP Line | MULUND-PUNE | KM 89.7,BHUSAVAL,34.46,Stagger Fault,3,Medium,Ria Srinivasan,2026-08-27 08:49,11.2 hrs,No,Closed,Power block requested
+OHE-CR-0032,Section-SR-024,25 kV AC,UP Line | THANE-SOLAPUR | KM 392.3,NASIK ROAD,184.14,Stagger Fault,3,Medium,Laban Mangat,2026-05-29 08:19,12.0 hrs,Yes,Under Repair,Waiting EB approval
+OHE-NER-0033,Section-CR-002,25 kV AC,UP Line | NANDED-VIRAR | KM 318.0,VASAI,0.73,Earthing Failure,1,Very Low,Isha Baral,2026-08-02 15:48,1.8 hrs,Yes,Closed,Power block requested
+OHE-SR-0034,Section-ER-027,1500 V DC,UP Line | PUNE-DDR | KM 355.8,PUNE,460.64,Contact Wire Wear Excess,2,Low,Karan Walla,2026-07-22 09:23,5.5 hrs,No,Closed,Temporary repair done
+OHE-WR-0035,Section-NER-038,25 kV AC,DN Line | AURANGABAD-DDR | KM 318.6,NGP,295.95,Pantograph Entanglement,5,Critical,Tanveer Cherian,2026-06-11 05:28,44.9 hrs,Yes,Under Repair,TPC alerted
+OHE-SCR-0036,Section-NCR-052,1500 V DC,DN Line | KHOPOLI-KURLA | KM 367.7,NASIK ROAD,135.98,Insulator Flashover,2,Low,Yoshita Purohit,2026-08-17 03:54,5.8 hrs,Yes,Open,Waiting EB approval
+OHE-SER-0037,Section-NER-030,1500 V DC,UP Line | IGATPURI-LTT | KM 268.0,NASIK ROAD,154.15,Feeder Cable Fault,1,Very Low,Tripti Narayan,2026-07-25 22:18,2.7 hrs,Yes,Under Repair,
+OHE-NCR-0038,Section-ER-003,25 kV AC,UP Line | KURLA-GHATKOPAR | KM 163.9,KHOPOLI,124.11,Booster Transformer Failure,2,Low,Anthony Dar,2026-06-10 00:01,4.2 hrs,Yes,Closed,TPC alerted
+OHE-NR-0039,Section-CR-002,1500 V DC,UP Line | GHATKOPAR-NASIK ROAD | KM 278.0,LTT,231.02,Sub-Station Trip,4,High,Mohammed Doshi,2026-05-07 22:15,21.5 hrs,Yes,Open,Power block requested
+OHE-SR-0040,Section-WR-009,25 kV AC,UP Line | KURLA-BHUSAVAL | KM 186.1,SOLAPUR,293.06,Contact Wire Wear Excess,4,High,Falguni Sarraf,2026-06-07 01:50,21.8 hrs,Yes,Open,Waiting EB approval
+OHE-SER-0041,Section-NCR-052,25 kV AC,DN Line | NGP-MULUND | KM 423.6,LTT,21.35,Stagger Fault,5,Critical,Tanvi Kar,2026-05-25 18:11,26.4 hrs,Yes,Pending EB,
+OHE-CR-0042,Section-SER-025,750 V DC,UP Line | IGATPURI-BSL | KM 177.0,KALYAN,139.93,Contact Wire Wear Excess,2,Low,Chaitanya Sekhon,2026-06-19 02:18,3.4 hrs,Yes,Under Repair,
+OHE-NER-0043,Section-CR-057,750 V DC,DN Line | MANMAD-PUNE | KM 43.9,DDR,209.62,Earthing Failure,2,Low,Yochana Dugal,2026-04-28 20:19,5.7 hrs,Yes,Under Repair,
+OHE-ECR-0044,Section-ER-051,25 kV AC,DN Line | BHUSAVAL-DADAR | KM 356.7,NANDED,390.72,Booster Transformer Failure,5,Critical,Amrita Morar,2026-05-25 16:52,67.8 hrs,Yes,Closed,Temporary repair done
+OHE-CR-0045,Section-SR-021,750 V DC,DN Line | PNVL-CSTM | KM 447.9,PUNE,404.33,Stagger Fault,2,Low,Arya Hayer,2026-05-11 12:11,4.6 hrs,Yes,Under Repair,Waiting EB approval
+OHE-SR-0046,Section-NCR-018,750 V DC,UP Line | KURLA-DADAR | KM 458.6,BELAPUR,498.2,Mast Damage,1,Very Low,Hitesh Sagar,2026-06-17 00:46,2.2 hrs,No,Closed,Waiting EB approval
+OHE-NCR-0047,Section-SR-021,750 V DC,UP Line | KHOPOLI-VIRAR | KM 457.0,KHOPOLI,350.28,Return Current Fault,1,Very Low,Brinda Verma,2026-06-30 13:11,2.1 hrs,Yes,Under Repair,Temporary repair done
+OHE-NR-0048,Section-ER-032,25 kV AC,UP Line | NGP-PUNE | KM 116.3,CSTM,263.22,Pantograph Entanglement,3,Medium,Forum Kar,2026-06-15 06:20,8.0 hrs,Yes,Under Repair,Waiting EB approval
+OHE-NR-0049,Section-ER-059,1500 V DC,UP Line | PUNE-CSTM | KM 73.9,BELAPUR,55.46,Dropper Wire Break,2,Low,Urvashi Ganguly,2026-03-01 06:21,5.6 hrs,Yes,Closed,
+OHE-NER-0050,Section-NER-038,25 kV AC,UP Line | VASAI-THANE | KM 161.3,PANVEL,474.35,Sub-Station Trip,5,Critical,Aishani Peri,2026-07-31 11:44,54.7 hrs,No,Closed,Waiting EB approval
+OHE-ECR-0051,Section-SER-045,750 V DC,UP Line | DADAR-VIRAR | KM 111.6,BHUSAVAL,153.41,OHE Height Deviation,3,Medium,Urmi Patla,2026-08-13 17:33,7.8 hrs,Yes,Open,
+OHE-NER-0052,Section-SR-055,750 V DC,UP Line | PUNE-BSL | KM 301.2,LONAVALA,282.78,Contact Wire Wear Excess,5,Critical,Kiaan Chakrabarti,2026-08-02 16:45,47.8 hrs,No,Open,Waiting EB approval
+OHE-SCR-0053,Section-NER-011,750 V DC,DN Line | MULUND-NGP | KM 410.8,NASIK ROAD,5.7,Mast Damage,2,Low,Madhav Raja,2026-06-20 21:03,3.7 hrs,Yes,Closed,TPC alerted
+OHE-CR-0054,Section-SR-004,1500 V DC,UP Line | NASIK ROAD-PANVEL | KM 209.8,MULUND,207.01,Contact Wire Wear Excess,4,High,Anjali Nair,2026-06-16 00:20,16.5 hrs,Yes,Pending EB,Power block requested
+OHE-NCR-0055,Section-NCR-042,750 V DC,UP Line | PNVL-BSL | KM 225.6,THANE,10.04,Feeder Cable Fault,4,High,Urvi Sharma,2026-06-14 02:10,23.4 hrs,Yes,Closed,Waiting EB approval
+OHE-NR-0056,Section-WR-047,25 kV AC,DN Line | NANDED-MULUND | KM 489.0,KOLHAPUR,492.64,Contact Wire Wear Excess,4,High,Vedant Shukla,2026-05-25 04:54,17.8 hrs,Yes,Pending EB,
+OHE-NER-0057,Section-NER-011,25 kV AC,UP Line | LTT-VASAI | KM 102.8,IGATPURI,348.6,OHE Height Deviation,1,Very Low,Robert Sibal,2026-05-24 08:48,2.9 hrs,Yes,Closed,
+OHE-SR-0058,Section-WR-007,25 kV AC,DN Line | BHUSAVAL-SOLAPUR | KM 274.8,DDR,27.25,Pantograph Entanglement,2,Low,Maya Dhawan,2026-03-16 23:50,4.3 hrs,No,Pending EB,Waiting EB approval
+OHE-SR-0059,Section-NER-011,750 V DC,UP Line | THANE-NGP | KM 236.8,THANE,392.44,Stagger Fault,1,Very Low,Nidra Nazareth,2026-06-30 05:48,2.0 hrs,Yes,Closed,Power block requested
+OHE-NER-0060,Section-CR-012,1500 V DC,DN Line | MULUND-BHUSAVAL | KM 184.7,PUNE,131.65,Stagger Fault,3,Medium,Anirudh Patla,2026-08-25 18:32,7.6 hrs,No,Open,Waiting EB approval
+OHE-WR-0061,Section-NR-006,750 V DC,UP Line | VIRAR-DADAR | KM 270.7,NANDED,30.49,Section Insulator Damage,4,High,Falan Sibal,2026-06-22 17:22,21.8 hrs,No,Pending EB,Mast replacement needed
+OHE-SER-0062,Section-ECR-020,25 kV AC,UP Line | BHUSAVAL-MULUND | KM 427.0,AURANGABAD,285.61,Dropper Wire Break,4,High,Caleb Kaul,2026-07-21 18:22,21.6 hrs,Yes,Under Repair,Power block requested
+OHE-SER-0063,Section-CR-012,25 kV AC,UP Line | MMCT-DADAR | KM 96.4,IGATPURI,39.18,Earthing Failure,5,Critical,Falguni Nagi,2026-07-04 05:32,44.9 hrs,Yes,Under Repair,Mast replacement needed
+OHE-WR-0064,Section-NR-006,1500 V DC,DN Line | NANDED-BHUSAVAL | KM 276.0,AURANGABAD,229.08,Over-Speed Governor Fault,2,Low,Thomas Kota,2026-03-02 13:51,3.0 hrs,Yes,Pending EB,Power block requested
+OHE-NR-0065,Section-WR-037,750 V DC,UP Line | SOLAPUR-BELAPUR | KM 482.4,DOMBIVLI,52.82,Sub-Station Trip,2,Low,Charles Madan,2026-04-27 09:07,3.3 hrs,No,Closed,Temporary repair done
+OHE-SER-0066,Section-WR-037,750 V DC,DN Line | MANMAD-PUNE | KM 86.1,DDR,309.12,Earthing Failure,2,Low,Udarsh Chawla,2026-08-18 10:50,5.1 hrs,Yes,Pending EB,TPC alerted
+OHE-CR-0067,Section-NER-048,1500 V DC,UP Line | DOMBIVLI-KALYAN | KM 448.5,VASAI,408.69,Feeder Cable Fault,3,Medium,Chanchal Parmar,2026-05-03 04:40,7.9 hrs,No,Open,Waiting EB approval
+OHE-SER-0068,Section-ECR-050,1500 V DC,UP Line | KALYAN-PANVEL | KM 208.4,MMCT,220.86,Contact Wire Wear Excess,1,Very Low,Maya Sami,2026-06-27 05:26,2.6 hrs,Yes,Pending EB,Mast replacement needed
+OHE-CR-0069,Section-NR-033,25 kV AC,DN Line | NGP-THANE | KM 354.8,DDR,390.26,Dropper Wire Break,4,High,Gaurav Sachdev,2026-03-10 21:18,22.6 hrs,Yes,Under Repair,Waiting EB approval
+OHE-SR-0070,Section-NCR-054,25 kV AC,DN Line | PNVL-PUNE | KM 228.2,KHOPOLI,99.55,Booster Transformer Failure,4,High,Jasmit Hari,2026-05-04 15:03,21.9 hrs,Yes,Pending EB,
+OHE-CR-0071,Section-SR-016,1500 V DC,DN Line | MANMAD-KOLHAPUR | KM 223.1,SOLAPUR,275.67,Booster Transformer Failure,5,Critical,Bahadurjit Shukla,2026-03-21 21:42,31.8 hrs,No,Open,TPC alerted
+OHE-CR-0072,Section-NER-011,750 V DC,UP Line | BELAPUR-MMCT | KM 428.6,KHANDALA,103.37,Earthing Failure,1,Very Low,Amaira Karan,2026-05-06 03:57,1.8 hrs,Yes,Open,Temporary repair done
+OHE-NR-0073,Section-WR-039,25 kV AC,DN Line | PNVL-KALYAN | KM 304.2,KHOPOLI,483.51,Earthing Failure,5,Critical,Kala Hayre,2026-06-24 07:04,37.2 hrs,No,Closed,Temporary repair done
+OHE-SER-0074,Section-ECR-020,750 V DC,UP Line | AURANGABAD-KURLA | KM 311.8,CSTM,255.76,Earthing Failure,2,Low,Umang Keer,2026-07-20 01:01,5.9 hrs,No,Closed,TPC alerted
+OHE-SER-0075,Section-SR-005,1500 V DC,DN Line | KALYAN-LONAVALA | KM 162.6,KALYAN,328.06,Contact Wire Wear Excess,3,Medium,Dhruv Mahajan,2026-04-19 17:27,9.9 hrs,Yes,Under Repair,Mast replacement needed
+OHE-CR-0076,Section-NCR-052,750 V DC,UP Line | BHUSAVAL-KHANDALA | KM 159.8,PANVEL,12.73,Stagger Fault,4,High,Raksha Yadav,2026-03-28 19:07,24.0 hrs,No,Pending EB,Temporary repair done
+OHE-CR-0077,Section-NER-038,750 V DC,UP Line | SOLAPUR-KURLA | KM 95.0,KHANDALA,267.32,Sub-Station Trip,2,Low,Dev Natt,2026-03-06 06:35,4.4 hrs,Yes,Closed,Mast replacement needed
+OHE-NR-0078,Section-NCR-054,750 V DC,UP Line | MULUND-NANDED | KM 90.6,MANMAD,63.97,Feeder Cable Fault,2,Low,Yash Ravi,2026-07-09 22:07,5.2 hrs,Yes,Under Repair,
+OHE-WR-0079,Section-SR-015,1500 V DC,DN Line | PNVL-PANVEL | KM 435.7,DADAR,443.42,Booster Transformer Failure,4,High,Zayan Sur,2026-06-28 16:11,15.1 hrs,No,Pending EB,Power block requested
+OHE-NCR-0080,Section-NER-038,750 V DC,UP Line | NGP-MANMAD | KM 444.7,GHATKOPAR,340.35,Dropper Wire Break,2,Low,Vansha Merchant,2026-03-24 23:24,3.9 hrs,Yes,Under Repair,Waiting EB approval
+OHE-SCR-0081,Section-ER-027,750 V DC,UP Line | MULUND-DOMBIVLI | KM 493.3,VASAI,431.2,OHE Wire Break,5,Critical,Faqid Batra,2026-05-09 11:22,61.4 hrs,No,Closed,
+OHE-SCR-0082,Section-SCR-041,25 kV AC,UP Line | CSTM-NASIK ROAD | KM 136.8,SOLAPUR,382.24,Stagger Fault,5,Critical,Ranbir Wadhwa,2026-07-05 00:18,61.7 hrs,Yes,Under Repair,Mast replacement needed
+OHE-NER-0083,Section-NCR-026,1500 V DC,UP Line | MANMAD-BHUSAVAL | KM 2.3,PANVEL,186.55,Pantograph Entanglement,2,Low,Bhavini Anne,2026-06-19 22:03,5.7 hrs,Yes,Under Repair,Power block requested
+OHE-SR-0084,Section-SR-015,750 V DC,UP Line | MULUND-VIRAR | KM 156.0,BHUSAVAL,251.67,Feeder Cable Fault,3,Medium,Finn Dash,2026-03-18 23:04,7.0 hrs,Yes,Closed,TPC alerted
+OHE-ECR-0085,Section-WR-039,750 V DC,UP Line | VASAI-IGATPURI | KM 444.0,VASAI,498.07,Stagger Fault,2,Low,Ishanvi Sehgal,2026-03-08 11:37,4.1 hrs,Yes,Under Repair,Temporary repair done
+OHE-SR-0086,Section-WR-047,25 kV AC,UP Line | MMCT-PANVEL | KM 11.0,LTT,183.3,Earthing Failure,1,Very Low,Nihal Dugar,2026-06-24 12:41,2.6 hrs,No,Closed,Mast replacement needed
+OHE-NCR-0087,Section-SR-004,750 V DC,UP Line | LTT-LONAVALA | KM 418.1,KHOPOLI,57.89,Stagger Fault,3,Medium,Pavani Agate,2026-03-12 23:10,8.3 hrs,Yes,Closed,Temporary repair done
+OHE-SR-0088,Section-SER-045,750 V DC,UP Line | LONAVALA-CSTM | KM 150.6,KHANDALA,260.15,Return Current Fault,3,Medium,Amaira Khalsa,2026-07-06 19:39,9.6 hrs,Yes,Pending EB,Power block requested
+OHE-NCR-0089,Section-ECR-008,1500 V DC,UP Line | LTT-DADAR | KM 53.1,KOLHAPUR,99.87,Feeder Cable Fault,3,Medium,Wakeeta Sawhney,2026-07-14 10:55,11.0 hrs,Yes,Closed,
+OHE-NR-0090,Section-ER-003,750 V DC,DN Line | MANMAD-DOMBIVLI | KM 103.8,VASAI,117.25,Pantograph Entanglement,2,Low,Anita Chaudhry,2026-05-27 14:45,5.0 hrs,Yes,Pending EB,Waiting EB approval
+OHE-ECR-0091,Section-SR-005,750 V DC,UP Line | PANVEL-LTT | KM 452.4,NASIK ROAD,494.33,Feeder Cable Fault,5,Critical,Omisha Rout,2026-06-21 23:23,36.7 hrs,Yes,Open,Waiting EB approval
+OHE-ER-0092,Section-SR-024,750 V DC,UP Line | VASAI-IGATPURI | KM 369.3,GHATKOPAR,379.1,Pantograph Entanglement,4,High,Hardik Sane,2026-08-04 06:09,12.1 hrs,Yes,Under Repair,TPC alerted
+OHE-SER-0093,Section-SCR-040,1500 V DC,DN Line | MULUND-PANVEL | KM 46.5,BSL,56.92,Section Insulator Damage,2,Low,Yasti Krishnamurthy,2026-07-06 01:03,5.9 hrs,No,Pending EB,
+OHE-NER-0094,Section-NCR-042,25 kV AC,UP Line | LTT-DDR | KM 348.1,GHATKOPAR,79.7,Section Insulator Damage,4,High,Quincy Bose,2026-07-17 10:04,22.9 hrs,No,Pending EB,Waiting EB approval
+OHE-SCR-0095,Section-SCR-040,25 kV AC,UP Line | GHATKOPAR-KHANDALA | KM 440.0,MANMAD,460.2,Insulator Flashover,3,Medium,Reva Das,2026-08-23 23:33,11.3 hrs,No,Open,Power block requested
+OHE-SCR-0096,Section-WR-001,750 V DC,UP Line | GHATKOPAR-KHANDALA | KM 262.4,KHANDALA,436.57,Dropper Wire Break,2,Low,Turvi Mody,2026-05-06 23:57,4.6 hrs,Yes,Open,Temporary repair done
+OHE-SR-0097,Section-SCR-031,1500 V DC,UP Line | KHANDALA-LONAVALA | KM 192.4,CSTM,321.7,OHE Wire Break,3,Medium,Kiaan Chandra,2026-04-11 01:18,9.0 hrs,No,Pending EB,Waiting EB approval
+OHE-SER-0098,Section-SR-021,25 kV AC,UP Line | VASAI-KALYAN | KM 25.2,NANDED,321.66,Section Insulator Damage,1,Very Low,Ladli Murty,2026-05-12 09:55,2.6 hrs,Yes,Pending EB,Temporary repair done
+OHE-SER-0099,Section-NR-006,1500 V DC,DN Line | NASIK ROAD-VASAI | KM 59.4,PANVEL,326.69,Insulator Flashover,4,High,Harsh Shukla,2026-06-24 20:50,16.8 hrs,Yes,Open,Power block requested
+OHE-NCR-0100,Section-SCR-041,1500 V DC,DN Line | MULUND-AURANGABAD | KM 281.2,VASAI,181.67,Pantograph Entanglement,4,High,Kritika Memon,2026-08-12 13:23,21.8 hrs,No,Closed,Mast replacement needed

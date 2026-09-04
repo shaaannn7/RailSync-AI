@@ -1,0 +1,47 @@
+===========================================================================
+  WEEKLY MAINTENANCE BLOCK SCHEDULE REPORT
+  Generated : 2026-09-04 13:24:16
+===========================================================================
+
+  SCHEDULE SUMMARY
+  -------------------------------------------------------
+  Total blocks scheduled     : 220
+  Total task assignments      : 228
+  Tasks unscheduled           : 0
+  Multi-department blocks     : 7
+  Avg tasks per block         : 1.0
+
+  DAY-WISE BREAKDOWN
+  -------------------------------------------------------
+  2025-03-25 (Tuesday  ) | Blocks:  38 | Tasks:  38
+  2025-03-26 (Wednesday) | Blocks:  39 | Tasks:  40
+  2025-03-27 (Thursday ) | Blocks:  38 | Tasks:  39
+  2025-03-28 (Friday   ) | Blocks:  39 | Tasks:  44
+  2025-03-29 (Saturday ) | Blocks:  39 | Tasks:  40
+  2025-03-30 (Sunday   ) | Blocks:  27 | Tasks:  27
+
+  PRIORITY COVERAGE
+  -------------------------------------------------------
+  P1 - CRITICAL        |  88 tasks scheduled
+  P2 - HIGH            |  98 tasks scheduled
+  P3 - MEDIUM          |  42 tasks scheduled
+
+  TOP 15 HIGHEST-PRIORITY BLOCKS
+  ---------------------------------------------------------------------------
+  2025-03-25 00:00 - 06:00 | TRK-CR-0025 | Tasks:1 | TMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SER-0019 | Tasks:1 | TDMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SCR-0050 | Tasks:1 | SMMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SCR-0034 | Tasks:1 | TDMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SCR-0028 | Tasks:1 | TMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SCR-0024 | Tasks:1 | TMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SCR-0010 | Tasks:1 | SMMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SCR-0009 | Tasks:1 | SMMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SCR-0007 | Tasks:1 | TMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-SER-0036 | Tasks:1 | SMMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-NR-0039 | Tasks:1 | TMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-NR-0015 | Tasks:1 | TMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-NER-0049 | Tasks:1 | TMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-NER-0047 | Tasks:1 | TDMS | P1 - CRITICAL
+  2025-03-26 00:00 - 06:00 | TRK-NER-0037 | Tasks:1 | TMS | P1 - CRITICAL
+
+===========================================================================

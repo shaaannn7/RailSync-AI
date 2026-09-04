@@ -1,0 +1,101 @@
+Track_ID,Section,Location,Station_From,Station_To,KM_Marker,Defect_Type,Severity,Severity_Label,Inspection_Type,Reported_By,Reported_Date,Estimated_Repair_Time,Repair_Status,Remarks
+TRK-NR-0001,DN Line,UP Line | NGP-BELAPUR | KM 23.6,DDR,LONAVALA,79.99,Joint Gap Excess,2,Low,Visual Inspection,Baljiwan Choudhary,2026-08-15 09:29,4.8 hrs,Deferred,Awaiting material
+TRK-SER-0002,DN Line,UP Line | NANDED-GHATKOPAR | KM 471.2,KHANDALA,MULUND,268.49,Rail Wear (Lateral),3,Medium,Ultrasonic Testing,Gaurangi Arora,2026-08-12 00:15,6.7 hrs,Deferred,Scheduled for maintenance block
+TRK-ER-0003,UP Line,DN Line | AURANGABAD-DOMBIVLI | KM 53.2,KURLA,LONAVALA,253.83,Gauge Widening,2,Low,Trolley Inspection,Karan Chand,2026-05-20 11:21,4.1 hrs,Under Repair,Gang deployed
+TRK-ECR-0004,UP Line,UP Line | KOLHAPUR-VASAI | KM 244.3,DOMBIVLI,VIRAR,439.36,Buckling Risk,5,Critical,Ultrasonic Testing,Alka Saxena,2026-04-23 22:24,35.5 hrs,Under Repair,Gang deployed
+TRK-WR-0005,DN Line,UP Line | KURLA-NGP | KM 489.0,DDR,KHANDALA,237.64,Missing Spike,5,Critical,Trolley Inspection,Farhan Ghosh,2026-07-05 05:13,36.7 hrs,Deferred,Scheduled for maintenance block
+TRK-SR-0006,DN Line,DN Line | BHUSAVAL-KHANDALA | KM 324.9,MULUND,AURANGABAD,225.74,Gauge Widening,5,Critical,Trolley Inspection,Imaran Gara,2026-08-12 16:40,27.1 hrs,Open,Gang deployed
+TRK-NCR-0007,UP Line,UP Line | CSTM-NGP | KM 353.9,PNVL,NGP,452.71,Buckling Risk,3,Medium,Ultrasonic Testing,Nathaniel Rattan,2026-06-13 22:04,6.4 hrs,Under Repair,Monitor closely
+TRK-SR-0008,UP Line,DN Line | PANVEL-DOMBIVLI | KM 441.2,PNVL,DADAR,236.49,Crack in Rail Head,3,Medium,Trolley Inspection,Vrinda Doshi,2026-06-30 00:56,6.6 hrs,Deferred,Monitor closely
+TRK-SER-0009,UP Line,UP Line | KHANDALA-LONAVALA | KM 492.1,PUNE,BHUSAVAL,364.11,Corrugation,2,Low,Foot Patrol,Lakshit Buch,2026-03-02 06:40,3.7 hrs,Under Repair,Gang deployed
+TRK-NER-0010,UP Line,UP Line | KALYAN-NASIK ROAD | KM 124.9,NASIK ROAD,DADAR,430.67,Missing Spike,2,Low,Foot Patrol,Praneel Sathe,2026-04-12 06:39,3.2 hrs,Open,Immediate attention required
+TRK-SR-0011,UP Line,DN Line | IGATPURI-MANMAD | KM 240.7,MULUND,PUNE,82.32,Weld Fracture,5,Critical,Visual Inspection,Ikshita Bumb,2026-07-14 19:52,36.7 hrs,Deferred,Monitor closely
+TRK-ECR-0012,DN Line,UP Line | DDR-MMCT | KM 148.4,SOLAPUR,PANVEL,271.1,Rail End Batter,2,Low,Ultrasonic Testing,Sai Walla,2026-07-12 01:54,3.2 hrs,Deferred,Gang deployed
+TRK-ECR-0013,UP Line,UP Line | PUNE-AURANGABAD | KM 40.1,NGP,KOLHAPUR,33.98,Buckling Risk,5,Critical,Trolley Inspection,Vihaan Dhar,2026-07-23 02:56,43.4 hrs,Under Repair,Gang deployed
+TRK-NCR-0014,UP Line,DN Line | IGATPURI-KHANDALA | KM 291.8,DOMBIVLI,KALYAN,102.13,Rail End Batter,3,Medium,Ultrasonic Testing,Laksh Chokshi,2026-07-15 04:40,7.4 hrs,Deferred,Scheduled for maintenance block
+TRK-ER-0015,DN Line,UP Line | VASAI-DOMBIVLI | KM 375.9,CSTM,NASIK ROAD,310.58,Ballast Voids,3,Medium,Foot Patrol,Irya Dhingra,2026-06-21 07:00,6.4 hrs,Under Repair,Gang deployed
+TRK-SCR-0016,UP Line,UP Line | MULUND-PNVL | KM 184.8,NASIK ROAD,KURLA,271.61,Rail Wear (Lateral),2,Low,Foot Patrol,Gaurangi Guha,2026-08-02 17:15,5.0 hrs,Closed,
+TRK-NR-0017,DN Line,UP Line | LTT-MULUND | KM 53.5,KALYAN,THANE,302.41,Rail End Batter,1,Very Low,Ultrasonic Testing,Rajata Doctor,2026-05-01 17:41,1.4 hrs,Closed,Gang deployed
+TRK-CR-0018,UP Line,UP Line | LONAVALA-IGATPURI | KM 414.7,CSTM,VASAI,385.56,Joint Gap Excess,2,Low,Ultrasonic Testing,Onkar Chandran,2026-08-01 19:51,3.5 hrs,Deferred,Gang deployed
+TRK-ECR-0019,UP Line,UP Line | LTT-NGP | KM 472.5,NANDED,PUNE,417.3,Ballast Voids,3,Medium,Trolley Inspection,Girish Dara,2026-08-21 16:20,8.6 hrs,Open,Monitor closely
+TRK-CR-0020,DN Line,UP Line | MMCT-KHANDALA | KM 124.8,VIRAR,BELAPUR,279.94,Buckling Risk,2,Low,Visual Inspection,Madhav Barad,2026-06-01 00:39,5.9 hrs,Under Repair,Scheduled for maintenance block
+TRK-NR-0021,DN Line,DN Line | CSTM-BSL | KM 368.3,DADAR,DOMBIVLI,205.86,Joint Gap Excess,4,High,Trolley Inspection,Anirudh Ramesh,2026-03-12 21:51,15.2 hrs,Open,Awaiting material
+TRK-SER-0022,UP Line,DN Line | MMCT-KURLA | KM 459.2,THANE,KURLA,397.67,Gauge Widening,4,High,Trolley Inspection,Chakradhar Dani,2026-03-27 00:20,12.3 hrs,Under Repair,Awaiting material
+TRK-WR-0023,DN Line,DN Line | VIRAR-LONAVALA | KM 254.7,CSTM,LTT,438.52,Rail Wear (Lateral),2,Low,Trolley Inspection,Xavier Saha,2026-08-04 19:15,4.7 hrs,Closed,Immediate attention required
+TRK-NER-0024,DN Line,UP Line | PANVEL-DADAR | KM 156.8,BHUSAVAL,MULUND,288.29,Rail Wear (Lateral),1,Very Low,Foot Patrol,Mahika Hari,2026-07-26 11:26,2.4 hrs,Open,Gang deployed
+TRK-ECR-0025,UP Line,DN Line | VIRAR-IGATPURI | KM 35.0,KOLHAPUR,VASAI,331.69,Rail Alignment Deviation,5,Critical,Ultrasonic Testing,Ansh Vyas,2026-08-13 20:03,48.3 hrs,Deferred,Monitor closely
+TRK-ER-0026,UP Line,DN Line | MMCT-IGATPURI | KM 332.5,KHANDALA,PANVEL,451.4,Ballast Voids,2,Low,Ultrasonic Testing,Atharv Chokshi,2026-04-28 04:38,4.2 hrs,Open,Monitor closely
+TRK-NER-0027,DN Line,DN Line | NASIK ROAD-KHANDALA | KM 106.9,DADAR,MULUND,479.92,Rail End Batter,2,Low,Trolley Inspection,Pratyush Palan,2026-08-01 22:27,5.0 hrs,Closed,Gang deployed
+TRK-NCR-0028,DN Line,UP Line | NGP-KURLA | KM 476.0,KHANDALA,THANE,112.32,Gauge Widening,3,Medium,Trolley Inspection,Gunbir Basu,2026-04-03 09:16,6.1 hrs,Under Repair,Awaiting material
+TRK-WR-0029,DN Line,UP Line | IGATPURI-MULUND | KM 314.9,KHOPOLI,KHOPOLI,191.99,Crack in Rail Head,3,Medium,Trolley Inspection,Kavya Deo,2026-05-21 18:43,6.9 hrs,Open,Immediate attention required
+TRK-SR-0030,UP Line,UP Line | DADAR-KHOPOLI | KM 259.0,NANDED,PNVL,458.74,Rail Alignment Deviation,4,High,Visual Inspection,Joshua Agate,2026-08-05 12:01,13.6 hrs,Deferred,
+TRK-ECR-0031,DN Line,DN Line | BELAPUR-MULUND | KM 221.3,KURLA,DOMBIVLI,273.94,Surface Irregularity,3,Medium,Trolley Inspection,Guneet Kadakia,2026-04-03 16:17,10.5 hrs,Deferred,Awaiting material
+TRK-SR-0032,DN Line,UP Line | BELAPUR-AURANGABAD | KM 242.3,KALYAN,NASIK ROAD,38.74,Rail Wear (Lateral),2,Low,Trolley Inspection,Yatan Mital,2026-08-15 19:19,3.8 hrs,Closed,Gang deployed
+TRK-NR-0033,UP Line,UP Line | BHUSAVAL-KHOPOLI | KM 76.4,NGP,IGATPURI,203.8,Missing Spike,1,Very Low,Visual Inspection,Sachi Mane,2026-07-09 08:23,1.8 hrs,Under Repair,Awaiting material
+TRK-NCR-0034,UP Line,DN Line | GHATKOPAR-MULUND | KM 382.8,MANMAD,CSTM,471.37,Rail Wear (Lateral),2,Low,Visual Inspection,Idika Peri,2026-03-18 01:02,5.6 hrs,Deferred,Gang deployed
+TRK-ECR-0035,UP Line,DN Line | MANMAD-PNVL | KM 136.5,CSTM,BHUSAVAL,168.06,Joint Gap Excess,3,Medium,Visual Inspection,Tanish Venkataraman,2026-06-04 10:50,10.3 hrs,Deferred,Scheduled for maintenance block
+TRK-ECR-0036,UP Line,UP Line | DOMBIVLI-BHUSAVAL | KM 295.9,NGP,LONAVALA,214.31,Buckling Risk,5,Critical,Visual Inspection,Girish Pathak,2026-06-14 16:41,32.7 hrs,Closed,Awaiting material
+TRK-SER-0037,DN Line,DN Line | VASAI-BELAPUR | KM 439.8,BELAPUR,KURLA,210.78,Buckling Risk,2,Low,Foot Patrol,Upma Cheema,2026-03-18 16:23,4.4 hrs,Open,Monitor closely
+TRK-WR-0038,UP Line,UP Line | BELAPUR-CSTM | KM 474.8,KURLA,CSTM,310.67,Gauge Widening,2,Low,Trolley Inspection,Anirudh Saran,2026-03-24 05:55,4.4 hrs,Open,Gang deployed
+TRK-SER-0039,DN Line,UP Line | BELAPUR-VIRAR | KM 83.9,BELAPUR,KURLA,81.88,Rail Wear (Lateral),5,Critical,Foot Patrol,Ishanvi Nagar,2026-07-19 00:01,51.8 hrs,Closed,Gang deployed
+TRK-NER-0040,DN Line,UP Line | KHOPOLI-MMCT | KM 38.0,LTT,KHOPOLI,386.24,Buckling Risk,3,Medium,Foot Patrol,Krishna Master,2026-06-21 03:59,10.8 hrs,Open,Monitor closely
+TRK-SCR-0041,UP Line,DN Line | AURANGABAD-LONAVALA | KM 170.6,KURLA,MANMAD,52.77,Rail Wear (Vertical),3,Medium,Visual Inspection,Dev Sekhon,2026-05-12 11:01,10.2 hrs,Deferred,Scheduled for maintenance block
+TRK-ER-0042,DN Line,DN Line | NASIK ROAD-IGATPURI | KM 412.9,VASAI,GHATKOPAR,122.75,Surface Irregularity,3,Medium,Foot Patrol,Chanakya Deo,2026-08-18 17:34,7.7 hrs,Deferred,Scheduled for maintenance block
+TRK-NCR-0043,DN Line,DN Line | VASAI-CSTM | KM 247.2,BSL,MANMAD,106.06,Corrugation,4,High,Ultrasonic Testing,Ekbal Virk,2026-08-17 10:41,16.1 hrs,Closed,Gang deployed
+TRK-SR-0044,UP Line,UP Line | PNVL-PANVEL | KM 203.2,KHOPOLI,MANMAD,322.95,Loose Sleeper,1,Very Low,Visual Inspection,Amaira Doshi,2026-03-09 21:10,2.6 hrs,Open,Monitor closely
+TRK-SR-0045,DN Line,DN Line | KHANDALA-SOLAPUR | KM 184.5,IGATPURI,PANVEL,275.19,Rail Wear (Vertical),2,Low,Visual Inspection,Nidhi Ramachandran,2026-03-06 12:59,3.8 hrs,Closed,Scheduled for maintenance block
+TRK-SR-0046,DN Line,UP Line | LTT-PANVEL | KM 267.9,MMCT,MMCT,369.3,Rail Wear (Lateral),1,Very Low,Ultrasonic Testing,Falguni Goel,2026-07-14 01:19,3.0 hrs,Under Repair,Monitor closely
+TRK-NR-0047,DN Line,DN Line | CSTM-KHOPOLI | KM 267.1,PUNE,PUNE,276.68,Rail End Batter,2,Low,Trolley Inspection,Madhavi Hegde,2026-05-18 21:54,4.9 hrs,Deferred,Immediate attention required
+TRK-NCR-0048,DN Line,UP Line | MANMAD-NASIK ROAD | KM 170.4,KALYAN,GHATKOPAR,238.86,Buckling Risk,4,High,Foot Patrol,Nandini Mohanty,2026-03-19 13:52,16.8 hrs,Open,Gang deployed
+TRK-CR-0049,UP Line,DN Line | DDR-DADAR | KM 281.4,NGP,PNVL,59.23,Corrugation,3,Medium,Visual Inspection,Leela Brar,2026-06-17 20:30,9.6 hrs,Under Repair,Gang deployed
+TRK-SER-0050,DN Line,DN Line | GHATKOPAR-SOLAPUR | KM 495.0,SOLAPUR,KOLHAPUR,30.12,Rail End Batter,2,Low,Foot Patrol,Charles Kohli,2026-07-20 18:09,5.8 hrs,Under Repair,
+TRK-WR-0051,UP Line,UP Line | PNVL-BSL | KM 276.0,CSTM,IGATPURI,225.25,Ballast Voids,2,Low,Visual Inspection,Matthew Sathe,2026-08-18 09:21,3.9 hrs,Under Repair,Monitor closely
+TRK-SER-0052,UP Line,UP Line | KHANDALA-PNVL | KM 462.0,IGATPURI,LTT,272.28,Joint Gap Excess,3,Medium,Trolley Inspection,Brinda Rege,2026-04-21 20:20,11.5 hrs,Under Repair,Immediate attention required
+TRK-ER-0053,DN Line,DN Line | NASIK ROAD-LTT | KM 234.3,KHOPOLI,BHUSAVAL,471.34,Missing Spike,1,Very Low,Visual Inspection,Abhiram Radhakrishnan,2026-04-03 09:32,1.9 hrs,Open,Awaiting material
+TRK-NCR-0054,DN Line,UP Line | CSTM-NGP | KM 114.5,BELAPUR,KHANDALA,410.71,Ballast Voids,3,Medium,Foot Patrol,Anika Yadav,2026-04-03 17:54,10.6 hrs,Under Repair,Awaiting material
+TRK-SER-0055,DN Line,DN Line | BSL-SOLAPUR | KM 217.9,NGP,MANMAD,173.98,Rail Wear (Vertical),3,Medium,Ultrasonic Testing,Indali Padmanabhan,2026-03-29 10:43,10.0 hrs,Under Repair,Monitor closely
+TRK-SER-0056,DN Line,UP Line | KHANDALA-BHUSAVAL | KM 406.8,NASIK ROAD,NGP,157.26,Rail Wear (Vertical),2,Low,Foot Patrol,Eshana Wagle,2026-03-01 17:27,5.9 hrs,Deferred,Gang deployed
+TRK-CR-0057,DN Line,DN Line | IGATPURI-PUNE | KM 93.8,KOLHAPUR,BELAPUR,249.25,Loose Sleeper,4,High,Foot Patrol,Balhaar Pathak,2026-08-04 00:57,14.4 hrs,Under Repair,Monitor closely
+TRK-SER-0058,UP Line,UP Line | CSTM-LONAVALA | KM 304.4,KHOPOLI,BSL,155.38,Weld Fracture,2,Low,Visual Inspection,Zaitra Randhawa,2026-07-16 02:15,3.3 hrs,Open,Awaiting material
+TRK-NR-0059,DN Line,DN Line | DOMBIVLI-KHOPOLI | KM 145.9,IGATPURI,KURLA,241.25,Loose Sleeper,5,Critical,Trolley Inspection,Turvi Venkataraman,2026-07-07 14:55,45.9 hrs,Under Repair,Awaiting material
+TRK-NCR-0060,UP Line,DN Line | GHATKOPAR-NGP | KM 138.1,VASAI,DOMBIVLI,393.86,Rail Wear (Lateral),1,Very Low,Foot Patrol,Ishani Mittal,2026-06-22 18:01,1.6 hrs,Closed,Gang deployed
+TRK-SER-0061,UP Line,DN Line | NASIK ROAD-NANDED | KM 242.2,NANDED,BELAPUR,271.72,Loose Sleeper,3,Medium,Ultrasonic Testing,Urmi Bedi,2026-08-08 00:23,11.2 hrs,Under Repair,Gang deployed
+TRK-NER-0062,UP Line,DN Line | VASAI-PANVEL | KM 236.5,BHUSAVAL,KHANDALA,396.2,Joint Gap Excess,2,Low,Trolley Inspection,Vedika Kothari,2026-03-07 22:14,4.5 hrs,Open,Scheduled for maintenance block
+TRK-NCR-0063,DN Line,DN Line | GHATKOPAR-LTT | KM 437.1,LTT,AURANGABAD,455.22,Weld Fracture,3,Medium,Trolley Inspection,Wazir Mangal,2026-08-22 18:33,8.5 hrs,Under Repair,Immediate attention required
+TRK-ER-0064,DN Line,UP Line | KOLHAPUR-KHOPOLI | KM 198.7,GHATKOPAR,VASAI,426.17,Buckling Risk,2,Low,Visual Inspection,Gaurang Parikh,2026-07-14 05:03,5.9 hrs,Deferred,Gang deployed
+TRK-WR-0065,UP Line,UP Line | LONAVALA-KHANDALA | KM 460.5,PANVEL,NGP,216.99,Rail Alignment Deviation,1,Very Low,Foot Patrol,Vasatika Roy,2026-03-19 18:44,1.9 hrs,Closed,Immediate attention required
+TRK-CR-0066,DN Line,DN Line | VIRAR-IGATPURI | KM 72.8,SOLAPUR,KHANDALA,396.26,Broken Fish Plate,1,Very Low,Trolley Inspection,Dayita Agarwal,2026-08-08 20:16,1.2 hrs,Deferred,Gang deployed
+TRK-SER-0067,UP Line,DN Line | PNVL-NASIK ROAD | KM 319.0,KALYAN,KHANDALA,4.7,Corrugation,3,Medium,Visual Inspection,Girik Kant,2026-03-13 17:19,11.4 hrs,Under Repair,Immediate attention required
+TRK-SCR-0068,DN Line,DN Line | LONAVALA-IGATPURI | KM 345.2,GHATKOPAR,THANE,99.61,Crack in Rail Head,2,Low,Visual Inspection,Hemang Pall,2026-06-08 23:46,3.3 hrs,Deferred,Gang deployed
+TRK-ER-0069,DN Line,DN Line | CSTM-KURLA | KM 329.1,CSTM,SOLAPUR,432.53,Corrugation,2,Low,Foot Patrol,Tanveer Deo,2026-04-18 04:49,5.7 hrs,Deferred,Monitor closely
+TRK-SR-0070,DN Line,DN Line | PNVL-LONAVALA | KM 95.1,KHANDALA,BELAPUR,360.46,Joint Gap Excess,4,High,Trolley Inspection,Damini Batta,2026-04-22 08:02,19.5 hrs,Open,Monitor closely
+TRK-CR-0071,DN Line,DN Line | PANVEL-DDR | KM 45.1,VASAI,PANVEL,207.75,Gauge Widening,4,High,Trolley Inspection,Benjamin Krish,2026-06-04 10:35,21.4 hrs,Closed,Gang deployed
+TRK-ER-0072,UP Line,DN Line | KALYAN-DOMBIVLI | KM 412.3,DADAR,THANE,373.28,Rail Wear (Vertical),3,Medium,Foot Patrol,Jalsa Garg,2026-04-25 08:32,8.8 hrs,Open,Scheduled for maintenance block
+TRK-SR-0073,DN Line,UP Line | GHATKOPAR-DADAR | KM 278.7,DADAR,BHUSAVAL,6.96,Missing Spike,4,High,Foot Patrol,Nathan Shetty,2026-08-27 04:00,17.5 hrs,Closed,Gang deployed
+TRK-SCR-0074,UP Line,DN Line | KHANDALA-PNVL | KM 235.7,DOMBIVLI,KOLHAPUR,110.68,Rail Alignment Deviation,2,Low,Visual Inspection,Lila Saini,2026-07-08 18:50,5.7 hrs,Closed,
+TRK-NR-0075,UP Line,UP Line | PUNE-THANE | KM 498.0,LTT,PNVL,443.63,Broken Fish Plate,2,Low,Visual Inspection,Raagini Patla,2026-04-05 10:33,4.4 hrs,Deferred,Gang deployed
+TRK-NR-0076,DN Line,DN Line | LONAVALA-LTT | KM 416.8,KALYAN,PUNE,345.14,Gauge Widening,3,Medium,Visual Inspection,Bhavini Kapoor,2026-07-13 18:46,8.7 hrs,Under Repair,Monitor closely
+TRK-SCR-0077,DN Line,UP Line | PUNE-BHUSAVAL | KM 137.9,GHATKOPAR,KURLA,227.36,Joint Gap Excess,1,Very Low,Trolley Inspection,Yashasvi Deshmukh,2026-07-01 05:16,2.3 hrs,Open,Immediate attention required
+TRK-SR-0078,UP Line,UP Line | DADAR-SOLAPUR | KM 102.6,SOLAPUR,MMCT,406.53,Gauge Widening,4,High,Ultrasonic Testing,Alexander Sankar,2026-03-25 02:58,21.3 hrs,Open,Monitor closely
+TRK-NR-0079,UP Line,UP Line | NANDED-KALYAN | KM 399.3,KHANDALA,GHATKOPAR,12.89,Weld Fracture,4,High,Ultrasonic Testing,Charles Mitra,2026-06-25 13:05,21.5 hrs,Under Repair,Gang deployed
+TRK-NR-0080,DN Line,UP Line | PUNE-DDR | KM 370.9,PANVEL,NGP,238.12,Corrugation,2,Low,Ultrasonic Testing,Vincent Dave,2026-05-31 17:16,4.5 hrs,Open,Awaiting material
+TRK-NCR-0081,UP Line,DN Line | PANVEL-DADAR | KM 454.4,NASIK ROAD,LONAVALA,482.01,Weld Fracture,3,Medium,Visual Inspection,Hemangini Yadav,2026-05-25 02:39,11.1 hrs,Deferred,
+TRK-SER-0082,UP Line,UP Line | MULUND-NGP | KM 161.1,NGP,DDR,137.51,Joint Gap Excess,1,Very Low,Ultrasonic Testing,Tristan Raman,2026-03-15 20:56,1.8 hrs,Closed,Awaiting material
+TRK-NER-0083,UP Line,UP Line | DADAR-KHOPOLI | KM 57.2,IGATPURI,NASIK ROAD,444.05,Crack in Rail Head,3,Medium,Ultrasonic Testing,Dev Anand,2026-06-03 20:18,11.0 hrs,Deferred,Awaiting material
+TRK-SCR-0084,DN Line,UP Line | VASAI-KHANDALA | KM 127.4,KHANDALA,DOMBIVLI,237.13,Rail Alignment Deviation,3,Medium,Foot Patrol,Sachi Dada,2026-04-04 21:06,6.6 hrs,Open,
+TRK-NR-0085,UP Line,UP Line | SOLAPUR-NANDED | KM 280.8,IGATPURI,VIRAR,436.8,Corrugation,3,Medium,Visual Inspection,Sathvik Barad,2026-08-02 21:44,11.2 hrs,Open,Monitor closely
+TRK-SCR-0086,UP Line,DN Line | SOLAPUR-AURANGABAD | KM 106.4,PNVL,GHATKOPAR,54.11,Buckling Risk,3,Medium,Ultrasonic Testing,Elijah Varghese,2026-03-19 22:40,6.7 hrs,Closed,Gang deployed
+TRK-NER-0087,UP Line,DN Line | KOLHAPUR-DOMBIVLI | KM 328.9,CSTM,BSL,136.64,Corrugation,2,Low,Ultrasonic Testing,Thomas Dey,2026-08-02 04:52,5.8 hrs,Closed,Immediate attention required
+TRK-NR-0088,DN Line,UP Line | NGP-DDR | KM 370.5,NGP,PANVEL,265.24,Crack in Rail Head,1,Very Low,Visual Inspection,Januja Pandey,2026-04-28 11:23,1.9 hrs,Under Repair,Monitor closely
+TRK-SCR-0089,UP Line,UP Line | MULUND-PUNE | KM 77.8,KHANDALA,NGP,136.05,Joint Gap Excess,2,Low,Visual Inspection,Reyansh More,2026-07-29 01:01,4.5 hrs,Deferred,Awaiting material
+TRK-ECR-0090,UP Line,DN Line | VIRAR-IGATPURI | KM 55.4,AURANGABAD,KHANDALA,154.21,Gauge Widening,2,Low,Visual Inspection,Utkarsh Nadkarni,2026-05-07 18:41,6.0 hrs,Open,Immediate attention required
+TRK-SR-0091,UP Line,UP Line | BELAPUR-KALYAN | KM 144.7,CSTM,MANMAD,373.51,Broken Fish Plate,2,Low,Trolley Inspection,Ranbir Garg,2026-03-24 21:53,4.1 hrs,Under Repair,Gang deployed
+TRK-SCR-0092,UP Line,DN Line | BHUSAVAL-GHATKOPAR | KM 371.0,CSTM,NASIK ROAD,460.58,Buckling Risk,3,Medium,Ultrasonic Testing,Ganga Kuruvilla,2026-03-07 02:06,9.5 hrs,Deferred,
+TRK-ER-0093,UP Line,UP Line | BHUSAVAL-CSTM | KM 483.1,DADAR,KOLHAPUR,230.05,Rail End Batter,3,Medium,Ultrasonic Testing,Faras Krish,2026-07-28 14:06,6.5 hrs,Open,Scheduled for maintenance block
+TRK-NER-0094,UP Line,DN Line | BHUSAVAL-GHATKOPAR | KM 155.1,PNVL,VASAI,389.56,Rail Alignment Deviation,2,Low,Foot Patrol,Gunbir Bala,2026-03-16 00:04,4.6 hrs,Under Repair,Monitor closely
+TRK-NR-0095,UP Line,UP Line | LTT-DDR | KM 128.0,KOLHAPUR,DDR,380.11,Joint Gap Excess,2,Low,Foot Patrol,Nitara Mishra,2026-04-02 04:50,3.5 hrs,Deferred,Awaiting material
+TRK-NCR-0096,DN Line,DN Line | KHANDALA-DOMBIVLI | KM 441.0,GHATKOPAR,LONAVALA,158.07,Loose Sleeper,4,High,Foot Patrol,Qarin Lad,2026-05-25 12:52,17.6 hrs,Closed,Monitor closely
+TRK-SCR-0097,UP Line,UP Line | THANE-NASIK ROAD | KM 226.0,VIRAR,KURLA,143.54,Joint Gap Excess,3,Medium,Foot Patrol,Qadim Trivedi,2026-06-12 14:48,9.7 hrs,Deferred,Awaiting material
+TRK-CR-0098,DN Line,UP Line | DOMBIVLI-DADAR | KM 285.8,VASAI,KOLHAPUR,237.81,Broken Fish Plate,3,Medium,Foot Patrol,Ekani Kapur,2026-04-06 15:44,8.7 hrs,Closed,
+TRK-NR-0099,UP Line,DN Line | PNVL-KHOPOLI | KM 218.9,AURANGABAD,AURANGABAD,304.9,Rail Wear (Vertical),1,Very Low,Ultrasonic Testing,Fitan Dhar,2026-05-21 08:27,2.8 hrs,Deferred,Awaiting material
+TRK-NCR-0100,UP Line,UP Line | DADAR-LONAVALA | KM 323.7,VASAI,LTT,278.98,Crack in Rail Head,4,High,Ultrasonic Testing,Hitesh Trivedi,2026-07-13 09:56,15.0 hrs,Under Repair,Monitor closely

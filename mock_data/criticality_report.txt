@@ -1,0 +1,45 @@
+========================================================================
+  RAILWAY BLOCK PLANNING - MAINTENANCE CRITICALITY REPORT
+  Generated : 2026-09-04 13:24:05
+  Total Tasks: 300
+========================================================================
+
+  PRIORITY BAND SUMMARY
+  --------------------------------------------------
+  P1 - CRITICAL        | ######################################################################################## 88
+  P2 - HIGH            | ################################################################################################## 98
+  P3 - MEDIUM          | ########################################## 42
+  P4 - LOW             | ######################################################################## 72
+
+  TASKS BY SOURCE SYSTEM
+  --------------------------------------------------
+  SMMS   | Count: 100 | Avg Score:  63.3 | Max Score: 100.0
+  TDMS   | Count: 100 | Avg Score:  55.3 | Max Score: 100.0
+  TMS    | Count: 100 | Avg Score:  67.6 | Max Score: 100.0
+
+  TOP 20 MOST CRITICAL TASKS
+  ------------------------------------------------------------------------
+  Rank  Asset_ID           System Defect Type                    Sev  Score   Band
+  ------------------------------------------------------------------------
+  1     TRK-WR-0005        TMS    Missing Spike                  5    100.0   P1 - CRITICAL
+  2     TRK-SR-0006        TMS    Gauge Widening                 5    100.0   P1 - CRITICAL
+  3     TRK-SR-0011        TMS    Weld Fracture                  5    100.0   P1 - CRITICAL
+  4     TRK-ECR-0025       TMS    Rail Alignment Deviation       5    100.0   P1 - CRITICAL
+  5     SIG-SCR-0003       SMMS   BPAC Failure                   5    100.0   P1 - CRITICAL
+  6     SIG-SR-0035        SMMS   Axle Counter Failure           5    100.0   P1 - CRITICAL
+  7     SIG-WR-0060        SMMS   Block Instrument Failure       5    100.0   P1 - CRITICAL
+  8     SIG-ECR-0068       SMMS   Relay Contact Failure          5    100.0   P1 - CRITICAL
+  9     OHE-NER-0052       TDMS   Contact Wire Wear Excess       5    100.0   P1 - CRITICAL
+  10    OHE-CR-0071        TDMS   Booster Transformer Failure    5    100.0   P1 - CRITICAL
+  11    OHE-ECR-0091       TDMS   Feeder Cable Fault             5    100.0   P1 - CRITICAL
+  12    TRK-NR-0021        TMS    Joint Gap Excess               4    100.0   P1 - CRITICAL
+  13    TRK-SR-0030        TMS    Rail Alignment Deviation       4    100.0   P1 - CRITICAL
+  14    TRK-NCR-0048       TMS    Buckling Risk                  4    100.0   P1 - CRITICAL
+  15    TRK-SR-0070        TMS    Joint Gap Excess               4    100.0   P1 - CRITICAL
+  16    TRK-SR-0078        TMS    Gauge Widening                 4    100.0   P1 - CRITICAL
+  17    SIG-ECR-0011       SMMS   Track Circuit Failure          4    100.0   P1 - CRITICAL
+  18    SIG-NCR-0034       SMMS   Cable Cut                      4    100.0   P1 - CRITICAL
+  19    SIG-SCR-0036       SMMS   Axle Counter Failure           4    100.0   P1 - CRITICAL
+  20    SIG-NR-0050        SMMS   Axle Counter Failure           4    100.0   P1 - CRITICAL
+
+========================================================================

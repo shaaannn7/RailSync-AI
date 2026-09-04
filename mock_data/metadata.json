@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-08-30T15:49:54.519616",
+  "total_rows": 400,
+  "tables": {
+    "TMS": {
+      "rows": 100,
+      "columns": [
+        "Track_ID",
+        "Section",
+        "Location",
+        "Station_From",
+        "Station_To",
+        "KM_Marker",
+        "Defect_Type",
+        "Severity",
+        "Severity_Label",
+        "Inspection_Type",
+        "Reported_By",
+        "Reported_Date",
+        "Estimated_Repair_Time",
+        "Repair_Status",
+        "Remarks"
+      ]
+    },
+    "SMMS": {
+      "rows": 100,
+      "columns": [
+        "Signal_ID",
+        "Signal_Type",
+        "Location",
+        "Station",
+        "Department",
+        "Defect_Type",
+        "Severity",
+        "Severity_Label",
+        "Reported_By",
+        "Reported_Date",
+        "Estimated_Repair_Time",
+        "Repair_Status",
+        "Affected_Trains",
+        "Remarks"
+      ]
+    },
+    "TDMS": {
+      "rows": 100,
+      "columns": [
+        "Wire_Section_ID",
+        "Wire_Section_Name",
+        "Voltage_Level",
+        "Location",
+        "Station",
+        "KM_Marker",
+        "Defect_Type",
+        "Severity",
+        "Severity_Label",
+        "Reported_By",
+        "Reported_Date",
+        "Estimated_Repair_Time",
+        "Power_Block_Required",
+        "Repair_Status",
+        "Remarks"
+      ]
+    },
+    "COA": {
+      "rows": 100,
+      "columns": [
+        "Schedule_ID",
+        "Track_ID",
+        "Train_Number",
+        "Train_Name",
+        "Train_Type",
+        "Direction",
+        "Station_From",
+        "Station_To",
+        "Start_Time",
+        "End_Time",
+        "Duration_Min",
+        "Day_of_Week",
+        "Status",
+        "Delay_Min"
+      ]
+    }
+  }
+}
