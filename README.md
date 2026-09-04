@@ -39,28 +39,28 @@ This fragmentation leads to duplicate track closures, underutilized timetable ga
 
 ## 🖼️ System Interface & Screenshot Gallery
 
-### 1. Unified War Room Dashboard & Gantt Schedule Matrix
-Interactive Gantt timeline displaying planned maintenance windows, cross-departmental piggybacked slots, priority color codings, and quick-approval triggers for critical safety tasks.
+### 1. Interactive Dynamic Gantt Matrix & Real-Time Reschedule Engine
+Visualizes synchronized maintenance blocks, multi-departmental co-location ("Piggybacking") badges, priority color coding, and real-time reschedule tooltips.
 
-![Gantt Schedule Matrix View](screenshots/pre_enhancements/01_gantt_matrix_view.png)
+![Gantt Reschedule & Piggybacking Tooltip](screenshots/post_enhancements/03_gantt_reschedule_tooltip.png)
 
 ---
 
 ### 2. Multi-View Split Screen & Live Train Speed Radar
-Simultaneous view of scheduled maintenance blocks alongside live train corridor telemetry tracking key express trains (*12951 Mumbai Rajdhani*, *20901 Vande Bharat Express*, and *BOXN Freight Specials*).
+Simultaneous synchronized view of planned maintenance blocks alongside live corridor telemetry tracking key express trains (*12951 Mumbai Rajdhani*, *20901 Vande Bharat Express*, and *BOXN Freight Specials*).
 
-![Split View with Train Radar](screenshots/post_enhancements/04_split_view_train_radar.png)
+![Split View with Live Train Speed Radar](screenshots/post_enhancements/04_split_view_train_radar.png)
 
 ---
 
-### 3. Interactive GIS Network Map & Live GPS Fleet Tracking
-Real-time geospatial visualization of Western Corridor sectors, track health status, active speed restrictions, and live animated train positioning.
+### 3. Interactive GIS Network Corridor Map & Live GPS Fleet Tracking
+Geospatial visualization of Western Corridor sectors, track health status, active speed restrictions, and live animated train positioning.
 
 ![Geospatial Network Map View](screenshots/post_enhancements/05_network_map_train_radar.png)
 
 ---
 
-### 4. Bilingual Localization Support (English / हिन्दी)
+### 4. Bilingual Localization Engine (हिन्दी / English)
 Instant full-interface language switching adhering to Official Language guidelines for Indian Railways zonal headquarters and divisional operations.
 
 ![Hindi Language War Room Dashboard](screenshots/post_enhancements/02_hindi_language_dashboard.png)
@@ -68,25 +68,9 @@ Instant full-interface language switching adhering to Official Language guidelin
 ---
 
 ### 5. Multi-Format Official Exporter (PDF / Excel / CSV)
-Generate and download print-ready executive maintenance reports, tab-delimited Excel spreadsheets, and raw CSV files formatted to Railway Board standards.
+One-click generation and download of print-ready executive maintenance reports, tab-delimited Excel spreadsheets, and raw CSV files formatted to Railway Board standards.
 
-![Official Report Exporter](screenshots/post_enhancements/01_exporter_dropdown_en.png)
-
----
-
-### 6. Interactive Timetable Delay Simulation & Dynamic Re-Optimization
-Simulate sudden 12-minute freight delays or track obstructions to verify how RailSync AI autonomously shifts and re-optimizes downstream maintenance windows without creating network bottlenecks.
-
-![Simulated Delay State](screenshots/pre_enhancements/07_simulated_delay_state.png)
-
----
-
-### 7. Searchable Defect Matrix & Notifications System
-Comprehensive table view with multi-variable filters (System, Priority, Severity, Status) and real-time alert popovers for overdue critical maintenance.
-
-| Master Defect Table View | Real-Time Notifications Center |
-| :---: | :---: |
-| ![Table View](screenshots/pre_enhancements/03_table_view.png) | ![Notifications Popover](screenshots/pre_enhancements/05_notifications_popover.png) |
+![Official Report Exporter Dropdown](screenshots/post_enhancements/01_exporter_dropdown_en.png)
 
 ---
 
@@ -232,8 +216,7 @@ hackathon-2-railway/
 │   ├── master_backlog.csv          # Prioritized master backlog (300 scored tasks)
 │   └── weekly_block_schedule.json  # Optimized 7-day multi-department block plan
 ├── screenshots/                    # High-resolution application screenshots
-│   ├── post_enhancements/          # Language toggle, exporters, train radar, split view
-│   └── pre_enhancements/           # Gantt matrix, table view, settings, simulated delay
+│   └── post_enhancements/          # Language toggle, exporters, train radar, split view, tooltip
 ├── railway-dashboard/              # Modern React 19 + Vite Frontend
 │   ├── src/
 │   │   ├── components/
